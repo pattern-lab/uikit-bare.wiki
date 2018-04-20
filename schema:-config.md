@@ -1,6 +1,6 @@
 ``` js
 {
-  "$id": "Pattern Lab Node | patternPaths", 
+  "$id": "Pattern Lab Node | config", 
   "type": "object", 
   "definitions": {}, 
   "$schema": "http://json-schema.org/draft-07/schema#", 
