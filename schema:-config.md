@@ -532,6 +532,49 @@
           }
         }
       }
+    }, 
+    "plugins": {
+      "$id": "/properties/plugins", 
+      "type": "object", 
+      "properties": {
+        "@pattern-lab/plugin-tab": {
+          "$id": "/properties/plugins/properties/@pattern-lab/plugin-tab", 
+          "type": "object", 
+          "properties": {
+            "enabled": {
+              "$id": "/properties/plugins/properties/@pattern-lab/plugin-tab/properties/enabled", 
+              "type": "boolean", 
+              "examples": [
+                true
+              ]
+            }, 
+            "initialized": {
+              "$id": "/properties/plugins/properties/@pattern-lab/plugin-tab/properties/initialized", 
+              "type": "boolean", 
+              "examples": [
+                true
+              ]
+            }, 
+            "options": {
+              "$id": "/properties/plugins/properties/@pattern-lab/plugin-tab/properties/options", 
+              "type": "object", 
+              "properties": {
+                "tabsToAdd": {
+                  "$id": "/properties/plugins/properties/@pattern-lab/plugin-tab/properties/options/properties/tabsToAdd", 
+                  "type": "array", 
+                  "items": {
+                    "$id": "/properties/plugins/properties/@pattern-lab/plugin-tab/properties/options/properties/tabsToAdd/items", 
+                    "type": "string", 
+                    "examples": [
+                      ".json"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
     }
   }
 }
