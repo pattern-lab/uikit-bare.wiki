@@ -4,7 +4,7 @@ Use the following info to help build your custom UI:
 
 ### `patternlab-data.js` Variable Schemas:
 
-`var config...`:
+`var config...`: 
 
 `var ishControls...`:
 
