@@ -30,7 +30,7 @@
             "$id": "/properties/patternTypes/items/properties/patternType", 
             "type": "string", 
             "examples": [
-              "atoms"
+              "00-atoms"
             ]
           }, 
           "patternTypeDash": {
@@ -65,7 +65,7 @@
                   "$id": "/properties/patternTypes/items/properties/patternTypeItems/items/properties/patternSubtype", 
                   "type": "string", 
                   "examples": [
-                    "global"
+                    "00-global"
                   ]
                 }, 
                 "patternSubtypeDash": {
@@ -100,14 +100,14 @@
                         "$id": "/properties/patternTypes/items/properties/patternTypeItems/items/properties/patternSubtypeItems/items/properties/patternPath", 
                         "type": "string", 
                         "examples": [
-                          "atoms-global/index.html"
+                          "00-atoms-00-global/index.html"
                         ]
                       }, 
                       "patternType": {
                         "$id": "/properties/patternTypes/items/properties/patternTypeItems/items/properties/patternSubtypeItems/items/properties/patternType", 
                         "type": "string", 
                         "examples": [
-                          "atoms"
+                          "00-atoms"
                         ]
                       }, 
                       "order": {
@@ -148,7 +148,7 @@
                   "$id": "/properties/patternTypes/items/properties/patternItems/items/properties/patternPath", 
                   "type": "string", 
                   "examples": [
-                    "atoms/index.html"
+                    "00-atoms/index.html"
                   ]
                 }, 
                 "order": {
