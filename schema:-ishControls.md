@@ -1,6 +1,6 @@
 ``` js
 {
-  "$id": "Pattern Lab Node | config", 
+  "$id": "Pattern Lab Node | ishControls", 
   "type": "object", 
   "definitions": {}, 
   "$schema": "http://json-schema.org/draft-07/schema#", 
